@@ -1,0 +1,51 @@
+# 仅保留源码、图标和必要配置文件
+
+# Python 缓存
+__pycache__/
+*.py[oc]
+*.pyo
+*.pyd
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 测试 / 检查缓存
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# 通用构建产物
+build/
+dist/
+wheels/
+*.egg-info/
+*.log
+*.tmp
+*.bak
+
+# Nuitka / 打包输出
+*.exe
+*.dll
+*.msi
+*.build/
+*.dist/
+*.onefile-build/
+_nuitka_temp.build/
+_nuitka_temp.onefile-build/
+compiler_output/
+
+# 项目内已知生成目录
+main.build/
+main.dist/
+main.onefile-build/
+Explorer_Auto_Closer.build/
+Explorer_Auto_Closer.dist/
+Explorer_Auto_Closer.onefile-build/
+Explorer_Auto_Closer - 副本.dist/
+
+# 设计源文件（如不需要上传可忽略）
+*.psd

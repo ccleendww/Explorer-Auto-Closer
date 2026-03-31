@@ -1,0 +1,12 @@
+[project]
+name = "pyside-test"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "nuitka>=4.0.7",
+    "pyside6==6.6.3",
+    "pywin32>=311",
+    "rich>=14.3.3",
+]
